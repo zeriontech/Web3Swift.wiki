@@ -1,0 +1,1 @@
+With this library, you can easily send ethers from one account to another using provided domain logic.
